@@ -39,7 +39,7 @@ public class Seller {
 	private String location;
 
 	@Column(name = "seller_status", length = 20)
-	private String status = "Pending";
+	private String status = "Approved";
 	
 	@Column(name = "reset_token", length = 255, nullable = true)
 	private String resetToken = null;
